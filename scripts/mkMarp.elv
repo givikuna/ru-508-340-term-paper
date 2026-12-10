@@ -3,6 +3,7 @@
 use os
 
 var input  = presentation/slides.md
+var theme  = presentation/theme.css
 var output = presentation/slides.pdf
 
 if (not (os:exists $input)) {
@@ -10,10 +11,15 @@ if (not (os:exists $input)) {
     exit 1
 }
 
-echo 'Building '$input' -> '$output
+if (not (os:exists $theme)) {
+    echo 'error: '$theme' not found' >&2
+    exit 1
+}
+
+echo 'Building '$input' -> '$output' (theme: '$theme')'
 
 try {
-    marp --pdf --output $output $input
+    marp --pdf --theme $theme --output $output $input
 } catch e {
     echo 'error: marp failed: '$e >&2
     exit 1
