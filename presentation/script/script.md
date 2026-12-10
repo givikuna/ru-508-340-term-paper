@@ -30,7 +30,7 @@ Due to this, the Khitan women were expected to learn how to ride, hunt, and even
 
 The way that they dressed reflected their furthered freedoms in day-to-day life, often wearing outfits better fit for physical mobility and labor.
 
-They also often avoided taking on more Chinese-like dressing in order to stay more in touch with their culture.
+They also often did not partaking in taking on more Chinese-like dressing, as they still lived in the stepped (per Liao empire doing its best to keep the Khitan in the steppes).
 
 This is also why the Liao moved the Chinese to the steppes to work rather than going down to China themselves, to avoid sinification and loss of their culture.
 
@@ -40,28 +40,50 @@ Due to this, Khitan women were avoidant and did not become as "domestic" (in a w
 
 The Khitan women also had far more social and legal leverage than the Han Chinese women generally had.
 
+They did have levirate marriage, where they were expected to marry their husbands' brothers or another male relative of his (TO-DO (could a woman evade this? could she stay single? could she marry out of that family? how was this taken?))
+
 Divorce was permitted among the elite Khitan women, and the widows could inherit land and family estates.
 
-As such, the death of a husband was far less economically and socially fatal than for the Chinese women, however, it was still impactful (TO-DO (in what ways))
-
 Their ability to inherit property even extended to the husbands' private armies (if applicable), giving Khitan women a higher ability of function within the military spheres which were entirely and solely dominated by men in Chinese culture.
+
+As such, the death of a husband was far less economically and socially fatal than for the Chinese women (TO-DO (was it really fatal? how bad could it really get for the Chinese women after marriage? what rights and property did they retain? could they remarry? to whom?)), however, it was still impactful.
+
+They could get pushed out of their position or have their private militaries taken as they were seen as vulnerable, so they would often need backing from their sons or their natal clan to keep their position.
 
 ### Slide 7
 
 Elite women had recognized and accepted roles in Liao politics, they were able to partake in disputes, diplomacy, and military strategy (TO-DO (to what extent)).
 
-For example, Empress Shulu stabilized the early Liao state after Abaoji's death (TO-DO (details and how, and public's reactions)).
+For example, Empress Shulu stabilized the early Liao state after Abaoji's death.
 
-Empress Dowager was also a regent that personally led the troops and was actively involved in the war (TO-DO (in what ways, and what was the public's reaction))
+She was supposed to follow him, following the tradition of the wife dying with her husband, but she insisted on continuing as she believed it to be necessary.
+
+However, she did cut off her arm and bury it with her husband, Abaoji.
+
+She was respected by the Khitan nobles, and she kept the dynasty from fragmenting. However she also made enemies in this.
+
+She did eventually end up under house arrest until her death, but that was a political dispute rather than a direct result of her being a woman.
+
+Empress Dowager Chengtian was also a regent (for her 12 year old son) that personally led the troops and was actively involved in the war.
+
+She personally rode out deep into Song territory during a war between the two empires with her army, and eventually forced a negotiation, leading to over a century of peace.
+
+She was widely respected among the Liao and led alongside a rumored (but not official) Han Chinese romantic partner. She even performed a rebirth ceremony (TO-DO (what is this ceremony)) that was restricted for the emperors.
+
+Regents were allowed in Chinese society as well, and the Song did have multiple female regents, however, they were not directly involved in commanding the troops, and often ruled behind a lowered screen.
+
+Ruling behind a lowered screen was actually a literal tradition of the female regent sitting behind a sink or bamboo screen as the male officials spoke to her and heard her decisions but never directly looked at her.
+This was a way to maintain the inner and outer realms as separate, which would be insane in the Khitan society.
+
+They also faced constant pushback by the Confucians of society, and were expected to step down once a male heir came of age (TO-DO (was Chengtian not expected to step down as well?)).
 
 ### Slide 8
 
 The difficulties of living as a nomadic individual and often exposure to traumatic events like warfare is not necessarily a good thing. However, the fact that the Khitan women had the right to engage in such things, is a good thing in its own way.
 
-However, marriage was still used as a form of diplomacy. As such, Khitan women could get married off to men who they might not be particularly in love with, for the sake of politics, and they often wouldn't have much of a say in that (TO-DO (is this true?)). (TO-DO (were arranged marriages a thing? How common?))
+However, marriage was still used as a form of diplomacy. As such, Khitan women could get married off to men who they might not be particularly in love with, for the sake of politics, and they often wouldn't have much of a say in that. In fact, arranged marriages were the norm among the Khitan elite just as in Han society.
 
-The bride price was also (at least in my opinion) a disrespectful tradition that treated women as a commodity. It was a parallel to the dowry in China, which was given by the bride's family to the bride, and was owned by the bridge (at least legally).
-Whereas, the bride price was simply for the family of the bride's, given by the groom's family (or the groom himself). It was often livestock, money (TO-DO (was it ever just money?)), jewelry (TO-DO (was it ever just jewelry?)).
+However, it was still better than the Han Chinese women, as they had far more rights in terms of divorce and remarriage choices (TO-DO (in what ways exactly?)).
 
 In my paper, one of the main goals is not just to romanticize Khitan women's rights as better than the Han Chinese's, but also to acknowledge the multifaceted nature of this, by stating and understanding the downsides of being a Khitan woman, and in what ways they were dealing with systemic issues and societal issues, even if still better than that of the Han Chinese.
 
@@ -73,7 +95,9 @@ The inner or the domestic realm was something both men and women could and often
 
 However, this is not to imply that the domestic realm left women idle or powerless. In fact, it was the opposite.
 
-Many Chinese households had a production of some sorts, especially the elite families. Producing textile, sometimes having gardens or farming (TO-DO (did they?)). The elite households almost always had servants and many people in the household, leading to necessities of household logistics and managing the various servants.
+Many Chinese households had a production of some sorts, especially the elite families. Producing textile, weaving, and embroidery. Often, in larger families, the elite women would manage the business side of agriculture and farming, were in charge of collecting rent, and similar activities.
+
+The elite households almost always had servants and many people in the household, leading to necessities of household logistics and managing the various servants.
 
 All of this, was usually the responsibility of the women.
 
@@ -81,17 +105,29 @@ Of course, also, the women had to raise and teach the young, and had to rear the
 
 The authority of the women domestically, especially of the elite families, was actually very substantial.
 A wife of the head of an elite family was in hierarchical terms superior to the servants that may happen to be male.
-As she could give them orders, and give them work (TO-DO (is this true?)).
+As she could give them orders, and give them work.
 
-Their authority could, in theory, affect the outer realm too, proxied through her husband. If her husband was a higher ranking official, and listened to her advice (or simply just followed what she said), she could exert a level of power through him (TO-DO (was this a thing? was this common? are there examples?))
+Their authority could, in theory, affect the outer realm too, proxied through her husband. If her husband was a higher ranking official, and listened to her advice (or simply just followed what she said), she could exert a level of power through him.
+
+Confucians actually praised a wife that privately gave wise advice to her husband and kept him upright, but condemned a wife meddling in bribes, court factions, or other more important and political institutions.
 
 However, most of the time, the limit of their authority was generally inside the family walls.
 
 ### Slide 10
 
-In Han society, a woman's honor was tied (and increasingly so with time) to staying secluded in the home and out of the public view (TO-DO (in what ways?)).
+In Han society, a woman's honor was tied (and increasingly so with time) to staying secluded in the home and out of the public view.
 
-There was an emphasis on loyalty and widow chastity (TO-DO (compare this to the Khitan)).
+This was even enforced through their houses, as women often had a separate area to live in, where male guests wouldn't ever visit, and it was often rather removed from the main "outer" areas.
+
+Elite women even often wore face covering or hats that would limit how much of them was actually publicly visible when leaving their properties to go elsewhere.
+
+There was an emphasis on loyalty and widow chastity.
+However, remarriage was still legal and fairly common at the time.
+
+Many Confucians did see remarriage as a wrongful doing, and over time (in the future Ming and Qing dynasties) it became far less common and far more looked down upon.
+
+In comparison, for the Khitan women, chastity wasn't really a cultural ideal and remarriage was completely normal and carried no shame.
+A Khitan widow's honor was tied to protecting her clan, children, and estate, not to lifelong celibacy after her husband died.
 
 Women who tried to cross into the public politics often faced criticism and were viewed negatively by society (TO-DO (in what ways did they try to cross into the public realm? How could they do that? Why did they do that?))
 
@@ -99,12 +135,12 @@ This led to a institutionalized pressure that kept elite women out of formal gov
 
 ### Slide 11
 
-TO-DO
+This one is pretty clear.
 
 ### Slide 12
 
-TO-DO
+This one is pretty clear.
 
 ### Slide 13
 
-TO-DO
+So is this one.

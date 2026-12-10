@@ -25,7 +25,7 @@ _Givi Tsvariani_
 ## Historical Setting
 
 - **Timeframe:** 10th-11th centuries (Northern Song & Liao coexistence)
-- **Liao Dynasty (916-1125):** Of steppe origin Khitan rulers governing a dual nomadic and sedentary empire
+- **Liao Dynasty (907-1125):** Of steppe origin Khitan rulers governing a dual nomadic and sedentary empire
 - **Northern Song (960-1127):** Han Chinese empire shaped by resurgent Confucian statecraft
 
 ---
@@ -78,7 +78,8 @@ _Givi Tsvariani_
 
 - **Heavy physical burden:** Hardship of steppe labor, climate, and direct exposure to warfare
 - **Marriage as diplomacy:** High-status women were tightly bound to imperial clan alliances (Yelü-Xiao system)
-- **Bride-Price:** Paying for a wife was a disrespectful tradition that treated women as a commodity
+- **Levirate Marriage:** TO-DO
+- **Early Funerary:** TO-DO (buried with her dead husband if he was a lord)
 - **Goals:** Avoiding romanticizing Khitan women's rights, by acknowledging the downsides
 
 ---
@@ -107,6 +108,7 @@ _Givi Tsvariani_
 
 - **Northern Song trend:** Rising among elite women in the 10th-11th c., though not yet universal across classes _(Ko, 2007)_
 - **Liao contrast:** Far rarer among Liao Han women; virtually nonexistent among Khitan women
+- **Timeframe:** Footbinding didn't become notably popular until later in the 12th and 13th centuries, especially among the masses, it remained far more niche and mostly within the elites in the 10th and 11th centuries
 - **Why it matters:**
   - Han women could still perform _"inner"_ domestic tasks with bound feet
   - A Khitan woman could not ride, herd, or defend a camp without full mobility
@@ -119,7 +121,7 @@ _Givi Tsvariani_
 
 - Mote, Frederick. Imperial China: 900-1800. Cambridge, MA: Harvard University Press, 1999.
 - Ko, Dorothy. Cinderella's Sisters: A Revisionist History of Footbinding. Berkeley, Calif: University of California Press, 2007.
-- Twichett, Denis and Michael Loewe. The Cambridge History of China, Volume 6. Cambridge University Press, 1994.
+- Twitchett, Denis and Michael Loewe. The Cambridge History of China, Volume 6. Cambridge University Press, 1994.
 
 - Shea, Eiren. Intentional Identities: Liao Women's Dress and Cultural and Political Power. Acta Via Serica, Vol. 6, No. 2. Dec. 2021.
 - Ebrey, Patricia. Women and the Family in Chinese History. United Kingdom: Taylor & Francis, 2003.
