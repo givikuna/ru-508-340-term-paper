@@ -25,7 +25,7 @@
         in
         pkgs.mkShell {
           buildInputs = with pkgs; [
-            pup
+            marp-cli
             elvish
           ];
 
