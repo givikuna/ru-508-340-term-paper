@@ -1,0 +1,8 @@
+# editors
+.vscode
+
+# devbox
+.direnv
+
+# aigest
+aigest-*.xml
