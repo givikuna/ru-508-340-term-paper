@@ -72,7 +72,7 @@ For example, Empress Shulu stabilized the early Liao state after Abaoji's death.
 
 She was supposed to follow him, following the tradition of the wife dying with her husband, but she insisted on continuing as she believed it to be necessary.
 
-However, she did cut off her arm and bury it with her husband, Abaoji.
+However, she did cut off her hand and bury it with her husband, Abaoji.
 
 She was respected by the Khitan nobles, and she kept the dynasty from fragmenting. However she also made enemies in this.
 
@@ -89,7 +89,7 @@ Regents were allowed in Chinese society as well, and the Song did have multiple 
 Ruling behind a lowered screen was actually a literal tradition of the female regent sitting behind a sink or bamboo screen as the male officials spoke to her and heard her decisions but never directly looked at her.
 This was a way to maintain the inner and outer realms as separate, which would be insane in the Khitan society.
 
-They also faced constant pushback by the Confucians of society, and were expected to step down once a male heir came of age (TO-DO (was Chengtian not expected to step down as well?)).
+They also faced constant pushback by the Confucians of society, and were expected to step down once a male heir came of age.
 
 ### Slide 8
 
@@ -98,7 +98,7 @@ The difficulties of living as a nomadic individual and often exposure to traumat
 However, marriage was still used as a form of diplomacy. As such, Khitan women could get married off to men who they might not be particularly in love with, for the sake of politics, and they often wouldn't have much of a say in that. In fact, arranged marriages were the norm among the Khitan elite just as in Han society.
 
 However, it was still better than the Han Chinese women. As Han women could be divorced for being too talkative, jealous, failing to bear a son, or various other nonsensical reasons.
-A wife could never initiate divorce. The Khitan women could initiate divorce themselves, but this could be just a thing for the elites.
+A wife could generally not initiate divorce (there were reasons they could, but they were more limited). The Khitan women could initiate divorce themselves, but this could be just a thing for the elites.
 
 In my paper, one of the main goals is not just to romanticize Khitan women's rights as better than the Han Chinese's, but also to acknowledge the multifaceted nature of this, by stating and understanding the downsides of being a Khitan woman, and in what ways they were dealing with systemic issues and societal issues, even if still better than that of the Han Chinese.
 
