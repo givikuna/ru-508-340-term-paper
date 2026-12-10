@@ -1,10 +1,8 @@
 {
-  description = "Term Paper";
+  description = "Late Imperial China Term Paper";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-
-    flake-utils.url = "github:numtide/flake-utils";
 
     mk-script.url = "github:givikuna/nix-mkScript";
   };
@@ -13,25 +11,24 @@
     {
       self,
       nixpkgs,
-      flake-utils,
       mk-script,
     }:
-    flake-utils.lib.eachDefaultSystem (system: {
-      devShells.default =
-        let
-          pkgs = import nixpkgs {
-            inherit system;
-          };
-        in
-        pkgs.mkShell {
-          buildInputs = with pkgs; [
-            marp-cli
-            elvish
-          ];
+    let
+      system = "x86_64-linux";
+      pkgs = nixpkgs.legacyPackages.${system};
 
-          shellHook = ''
-            echo "hello"
-          '';
-        };
-    });
+      mkScript = mk-script.lib.mkScript pkgs { };
+    in
+    {
+      devShells.${system}.default = pkgs.mkShell {
+        buildInputs = with pkgs; [
+          marp-cli
+          elvish
+
+          (mkScript "mkMarp" "scripts/mkMarp.elv")
+          (mkScript "openSlides" "scripts/openSlides.elv")
+          (mkScript "pmk" "scripts/pmk.elv")
+        ];
+      };
+    };
 }
