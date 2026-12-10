@@ -1,2 +1,4 @@
 *.md linguist-detectable=false
+*.css linguist-detectable=false
+
 *.pdf linguist-detectable=false
