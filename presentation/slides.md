@@ -78,8 +78,8 @@ _Givi Tsvariani_
 
 - **Heavy physical burden:** Hardship of steppe labor, climate, and direct exposure to warfare
 - **Marriage as diplomacy:** High-status women were tightly bound to imperial clan alliances (Yelü-Xiao system)
-- **Levirate Marriage:** TO-DO
-- **Early Funerary:** TO-DO (buried with her dead husband if he was a lord)
+- **Levirate Marriage:** Many Khitan women were often married to their husbands' male family members to stay in the clan. While not enforced, it was often socially expected of them by their relatives.
+- **Early Funerary:** Elite Khitan women were expected to be buried alongside their dead husbands, this was especially common among the upper echelon of the elites
 - **Goals:** Avoiding romanticizing Khitan women's rights, by acknowledging the downsides
 
 ---
@@ -104,7 +104,7 @@ _Givi Tsvariani_
 
 ---
 
-## Footbinding: Mobility Made Physical
+## Footbinding
 
 - **Northern Song trend:** Rising among elite women in the 10th-11th c., though not yet universal across classes _(Ko, 2007)_
 - **Liao contrast:** Far rarer among Liao Han women; virtually nonexistent among Khitan women

@@ -40,19 +40,33 @@ Due to this, Khitan women were avoidant and did not become as "domestic" (in a w
 
 The Khitan women also had far more social and legal leverage than the Han Chinese women generally had.
 
-They did have levirate marriage, where they were expected to marry their husbands' brothers or another male relative of his (TO-DO (could a woman evade this? could she stay single? could she marry out of that family? how was this taken?))
+They did have levirate marriage, where they were expected to marry their husbands' brothers or another male relative of his. Elite women could evade this, especially if they had sons or backing from their clans, and stay unmarried. However, marrying into another clan would be discouraged.
+
+A big difference in Khitan and Han marriage was that Khitan natal clans stayed far more in contact with their married daughters than the Han, mistreatment, or political faction shifts would have her natal clan backing her. A dead husband leading to her having trouble in her new family could also lead to her natal clan backing her.
+In Han culture, this was far less common.
 
 Divorce was permitted among the elite Khitan women, and the widows could inherit land and family estates.
 
 Their ability to inherit property even extended to the husbands' private armies (if applicable), giving Khitan women a higher ability of function within the military spheres which were entirely and solely dominated by men in Chinese culture.
 
-As such, the death of a husband was far less economically and socially fatal than for the Chinese women (TO-DO (was it really fatal? how bad could it really get for the Chinese women after marriage? what rights and property did they retain? could they remarry? to whom?)), however, it was still impactful.
+As such, the death of a husband was far less economically and socially troublesome than for the Chinese women, however, it was still impactful.
 
 They could get pushed out of their position or have their private militaries taken as they were seen as vulnerable, so they would often need backing from their sons or their natal clan to keep their position.
 
+Also, it is important to note that, the death of a husband wasn't necessarily fatal for the Han Chinese.
+In the Northern Song, the dowry belonged to the woman, if widowed, she could legally take the entire dowry out of her husband's household.
+
+Han widows could remain in their new families and manage them even after their husbands' deaths too.
+
+Widows could actually re-marry in the Han culture by going back to her natal family with her dowry and having another arranged marriage. Levirate marriage, however, was illegal in Tang and Song law.
+
+However, for a poor woman without a large dowry, a widowhood could mean real destitution, might even be forced into being a servant or a concubine.
+
+It is also important to note that unlike the Khitan elite widows, the Han widows would not be able to inherit the husband's political authority, negotiate politically, or command armies.
+
 ### Slide 7
 
-Elite women had recognized and accepted roles in Liao politics, they were able to partake in disputes, diplomacy, and military strategy (TO-DO (to what extent)).
+Elite women had recognized and accepted roles in Liao politics, they were able to partake in disputes, diplomacy, and military strategy.
 
 For example, Empress Shulu stabilized the early Liao state after Abaoji's death.
 
@@ -68,7 +82,7 @@ Empress Dowager Chengtian was also a regent (for her 12 year old son) that perso
 
 She personally rode out deep into Song territory during a war between the two empires with her army, and eventually forced a negotiation, leading to over a century of peace.
 
-She was widely respected among the Liao and led alongside a rumored (but not official) Han Chinese romantic partner. She even performed a rebirth ceremony (TO-DO (what is this ceremony)) that was restricted for the emperors.
+She was widely respected among the Liao and led alongside a rumored (but not official) Han Chinese romantic partner. She even performed a rebirth ceremony that was restricted for the emperors (ritual that was a renewal and political legitimation performed every 12 years, or during moments of ascension and crisis to confirm a ruler's right to lead).
 
 Regents were allowed in Chinese society as well, and the Song did have multiple female regents, however, they were not directly involved in commanding the troops, and often ruled behind a lowered screen.
 
@@ -83,7 +97,8 @@ The difficulties of living as a nomadic individual and often exposure to traumat
 
 However, marriage was still used as a form of diplomacy. As such, Khitan women could get married off to men who they might not be particularly in love with, for the sake of politics, and they often wouldn't have much of a say in that. In fact, arranged marriages were the norm among the Khitan elite just as in Han society.
 
-However, it was still better than the Han Chinese women, as they had far more rights in terms of divorce and remarriage choices (TO-DO (in what ways exactly?)).
+However, it was still better than the Han Chinese women. As Han women could be divorced for being too talkative, jealous, failing to bear a son, or various other nonsensical reasons.
+A wife could never initiate divorce. The Khitan women could initiate divorce themselves, but this could be just a thing for the elites.
 
 In my paper, one of the main goals is not just to romanticize Khitan women's rights as better than the Han Chinese's, but also to acknowledge the multifaceted nature of this, by stating and understanding the downsides of being a Khitan woman, and in what ways they were dealing with systemic issues and societal issues, even if still better than that of the Han Chinese.
 
@@ -129,13 +144,17 @@ Many Confucians did see remarriage as a wrongful doing, and over time (in the fu
 In comparison, for the Khitan women, chastity wasn't really a cultural ideal and remarriage was completely normal and carried no shame.
 A Khitan widow's honor was tied to protecting her clan, children, and estate, not to lifelong celibacy after her husband died.
 
-Women who tried to cross into the public politics often faced criticism and were viewed negatively by society (TO-DO (in what ways did they try to cross into the public realm? How could they do that? Why did they do that?))
+Women who tried to cross into the public politics often faced criticism and were viewed negatively by society.
 
 This led to a institutionalized pressure that kept elite women out of formal governance, and led to women in general being very domestic and often limited in what they could do in Han society.
 
 ### Slide 11
 
-This one is pretty clear.
+Footbinding also begun to take a foothold in the 10th and 11th centuries, but wasn't popularized until the 12th and 13th centuries.
+
+It was a trend in the Northern Song for the elite, and was virtually nonexistent among the Khitan women. While remaining a very rare thing for the elite Liao Han women.
+
+It brings a clear contrast of how the two cultures treated what a woman's livelihood was supposed to be like, with Han women being with bound feet unable to do anything in the "outer" realm and it not affecting her ability to function in society, while a Khitan woman would not be able to function without her feet free, as she could not ride, herd, or fight, all of which she was expected to do.
 
 ### Slide 12
 
