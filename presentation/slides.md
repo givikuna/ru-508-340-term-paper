@@ -32,7 +32,9 @@ _Givi Tsvariani_
 
 ## Core Argument
 
-> Both Khitan and Han women faced major restrictions compared to today, but Khitan women held noticeably greater autonomy, mobility, and public authority than Han women.
+- Both Khitan and Han women faced major restrictions compared to today, but Khitan women held noticeably greater autonomy, mobility, and public authority than Han women.
+
+
 
 - **Han Chinese women:** Largely anchored to the _"inner"_ domestic sphere
 - **Khitan women:** Operated in both _"inner"_ and _"outer"_ realms without violating social norms
